@@ -1,20 +1,20 @@
 {
-  "name": "formencode",
-  "package": "FormEncode",
-  "version": "1.0.0",
-  "title": "مكتبة formencode — مكتبة formencode للغة APL للغة APL",
-  "description": "مكتبة formencode للغة APL. كلمات عربية للغة APL تلف حزمة formencode.",
-  "entry": "formencode_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "FormEncode"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "formencode"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-formencode"
+ "name": "formencode",
+ "package": "FormEncode",
+ "version": "1.0.0",
+ "title": "مكتبة formencode للغة APL",
+ "description": "مكتبة formencode للغة APL. كلمات عربية للغة APL تلف حزمة formencode.",
+ "entry": "formencode_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "FormEncode"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "formencode"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-formencode"
 }
